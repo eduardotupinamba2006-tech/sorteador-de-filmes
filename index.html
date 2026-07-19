@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sorteador de Filmes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>🎬 O que vamos assistir?</h1>
+    <p class="subtitle">Sem decisão em grupo travada de novo</p>
+
+    <textarea id="movies-input" rows="6" placeholder="Cole os filmes/séries, um por linha:
+Duna
+Interestelar
+Breaking Bad
+Round 6
+Oppenheimer"></textarea>
+
+    <button id="draw">🎲 Sortear</button>
+
+    <div id="result" class="result hidden">
+      <p class="result-label">Assistiremos:</p>
+      <h2 id="result-title"></h2>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
